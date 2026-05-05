@@ -28,3 +28,8 @@ EqualizerAI is a real-time audio equalization orchestrator that dynamically adju
 4. **Google Gemini API Key** (for AI features)
 
 *Note: Developed as a portfolio project. See the [Setup Guide](SETUP_GUIDE.md) for detailed installation instructions.*
+
+
+---
+
+[View Project on GitHub](https://github.com/pskeough/equalizer-ai)
