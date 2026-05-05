@@ -1,0 +1,48 @@
+# Environments
+venv/
+env/
+.venv/
+__pycache__/
+.deps_installed
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+
+# Data and Logs
+data/
+logs/
+.spotify_cache
+config.yaml
+
+# OS and IDE
+.vscode/
+.claude/
+.idea/
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Project Specific Bloat
+*.jpg
+*.ico
+*.png
+*.gif
+*.log
+temp_eq_replacement.js
+startup.bat
+
+# Intermediate Documentation/Logs (Random stuff)
+CONVERSATION_MEMORY.md
+INITIAL_PROFILE_IMPLEMENTATION.md
+SMART_CONTEXT_SUMMARY.md
+SPOTIFY_AUTH_FIX_SUMMARY.md
+VISUALIZER_BUGFIXES.md
+VISUALIZER_FIXES.md
+VISUAL_ELEMENTS_PLAN.md
+test_profile_api.md
+
+# Secrets
+.env
+secrets.json

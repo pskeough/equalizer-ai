@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EQVisualizer</title>
+    <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+    <div class="container">
+        <h1>EQVisualizer</h1>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="device-select">Audio Device:</label>
+                <select id="device-select">
+                    <option value="">Loading devices...</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="mode-select">Visualizer Mode:</label>
+                <select id="mode-select">
+                    <option value="circular">Circular Spectrum</option>
+                    <option value="pulsegrid">Pulse Grid</option>
+                    <option value="linear">Linear Bars</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="color-scheme-select">Color Scheme:</label>
+                <select id="color-scheme-select">
+                    <option value="cosmic">Cosmic (Purple/Blue)</option>
+                    <option value="fire">Fire (Red/Orange)</option>
+                    <option value="ocean">Ocean (Blue/Cyan)</option>
+                    <option value="forest">Forest (Green)</option>
+                    <option value="mono">Monochrome</option>
+                </select>
+            </div>
+
+            <button id="start-stop-btn">Start</button>
+            <button id="fullscreen-btn" title="Fullscreen (F)">⛶</button>
+        </div>
+
+        <div class="effects-controls">
+            <div class="toggle-group">
+                <label class="toggle-label">
+                    <input type="checkbox" id="particles-toggle">
+                    <span>Particles</span>
+                </label>
+                <label class="toggle-label">
+                    <input type="checkbox" id="trails-toggle" checked>
+                    <span>Motion Trails</span>
+                </label>
+                <label class="toggle-label">
+                    <input type="checkbox" id="mirror-toggle">
+                    <span>Mirror Mode (M)</span>
+                </label>
+                <label class="toggle-label">
+                    <input type="checkbox" id="bloom-toggle" checked>
+                    <span>Glow/Bloom</span>
+                </label>
+            </div>
+
+            <div class="slider-group">
+                <label for="sensitivity-slider">Sensitivity: <span id="sensitivity-value">1.0</span></label>
+                <input type="range" id="sensitivity-slider" min="0.5" max="2.5" step="0.1" value="1.0">
+            </div>
+        </div>
+
+        <canvas id="visualizer-canvas"></canvas>
+
+        <div class="keyboard-hints">
+            <span>Space: Start/Stop</span>
+            <span>F: Fullscreen</span>
+            <span>M: Mirror</span>
+            <span>1-5: Color Schemes</span>
+        </div>
+    </div>
+
+    <script src="visualizer.js?v=3"></script>
+</body>
+</html>
