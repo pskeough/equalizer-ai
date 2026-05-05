@@ -33,3 +33,8 @@ EqualizerAI is a real-time audio equalization orchestrator that dynamically adju
 ---
 
 [View Project on GitHub](https://github.com/pskeough/equalizer-ai)
+
+
+---
+
+[View Project on GitHub](https://github.com/pskeough/equalizer-ai)
